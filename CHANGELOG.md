@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.1](https://github.com/mddanish00/XUnity-AutoTranslator-LocalGatewayEndpoint/compare/v1.0.0...v1.0.1) (2026-12-03)
+
+
+### Bug Fixes
+
+* adjust formatting in glossary prompt output for consistency ([2e7d5c3](https://github.com/mddanish00/XUnity-AutoTranslator-LocalGatewayEndpoint/commit/2e7d5c32a2d80478ee88859d6c10c76147a9e45b))
+
 ## 1.0.0 (2026-11-12)
 
 
