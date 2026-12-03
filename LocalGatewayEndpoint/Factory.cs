@@ -100,9 +100,9 @@ namespace LocalGateway
                 if (raw.Trim().Contains(line.Raw))
                 {
                     if (string.IsNullOrEmpty(line.Context) == false)
-                        prompt.Append($"- {line.Raw}: {line.Result} (Context: {line.Context})\n");
+                        prompt.Append($"\n- {line.Raw}: {line.Result} (Context: {line.Context})");
                     else
-                        prompt.Append($"- {line.Raw}: {line.Result}\n");
+                        prompt.Append($"\n- {line.Raw}: {line.Result}");
 
                     appendCount++;
                 }
